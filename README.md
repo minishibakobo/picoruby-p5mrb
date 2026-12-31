@@ -1,4 +1,4 @@
-# picoruby-p5mrb
+# p5.mrb
 
 Rubyで絵を描いて動かす、[PicoRuby](https://github.com/picoruby/picoruby)のmrbgemです。
 
