@@ -4,11 +4,11 @@ Rubyで絵を描いて動かす、[PicoRuby](https://github.com/picoruby/picorub
 
 ![600枚の花びら](docs/flower.svg)
 
-**[ブラウザで試す](https://minishibakobo.github.io/picoruby-p5mrb/)**
+**[ブラウザで試す](https://minishibakobo.github.io/picoruby-p5mrb/?v=6bfc7fd2)**
 
 ## 最初のスケッチ
 
-[デモページ](https://minishibakobo.github.io/picoruby-p5mrb/)に貼って「プレイ」を押すと、黄色い丸が左右に揺れます。
+[デモページ](https://minishibakobo.github.io/picoruby-p5mrb/?v=6bfc7fd2)に貼って「プレイ」を押すと、黄色い丸が左右に揺れます。
 
 ```ruby
 def setup
